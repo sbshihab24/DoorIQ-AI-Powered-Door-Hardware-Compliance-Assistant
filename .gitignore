@@ -24,8 +24,6 @@ detailed_us_door_codes_reference.pdf
 detailed_us_door_codes_reference 2.pdf
 PROJECT_PLAN.md
 
-.env
-.env.*
 !.env.example
 *.log
 
@@ -39,3 +37,5 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
+node_modules
